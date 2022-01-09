@@ -20,7 +20,7 @@ It uses the RPi GPIOs to move a servo motor (using pin 18 at 50Hz)
 
 gmailWrapper creates a GmailWrapper class with functions drawing on IMAPClient and Smtplib to receive and send emails
 
-##CatCam
+## CatCam
 
 CatCam's main function is to take a picture of the food and save it to the raspberry pi
 
